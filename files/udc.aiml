@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+
+  <!-- Sambutan awal -->
+  <category>
+    <pattern>*</pattern>
+    <template>
+      <random>
+        <li>Halo! Aku dapat membantu kamu belajar sesuai dengan jurnal yang kamu buat loh.</li>
+        <li>Hi! Jika ada pertanyaan terkait jurnal bisa tanyakan di sini ya.</li>
+        <li>Selamat datang! Aku bisa bantu kamu merangkum jurnal. Silakan tanya jika ada yang belum dimengerti.</li>
+      </random>
+    </template>
+  </category>
+
+  <!-- NLP -->
+  
+  <category>
+    <pattern>apa judul dari jurnal yang dibahas</pattern>
+    <template>Simulasi Jaringan untuk Sistem Terdistribusi CloudStack dengan GNS3</template>
+  </category>
+
+  <category>
+    <pattern>bagaimana cara mengaksesnya</pattern>
+    <template>kamu dapat akses pada link ini https://doi.org/10.24912/jiksi.v12i2.31582 </template>
+  </category>
+
+  <category>
+    <pattern>jurnal ini terbit dimana</pattern>
+    <template>JIKSI(Jurnal Ilmu Komputer dan Sistem Informasi)</template>
+  </category>
+
+  <category>
+    <pattern>kapan jurnal ini terbit</pattern>
+    <template>28 juli 2024</template>
+  </category>
+
+  <category>
+    <pattern>siapakah yang membuat jurnal ini</pattern>
+    <template>Hans Nathanael Tedja,Valeroy Putra Sientika,Jason Sunaryo,Arethusa Rayhan,Alfian Indrajaya</template>
+  </category>
+  
+  <category>
+    <pattern>mengapa pakai gns3</pattern>
+    <template>Karena GNS3 merupakan aplikasi yang digunakan untuk uji coba networking.</template>
+  </category>
+  
+  <category>
+    <pattern>apa itu gns3</pattern>
+    <template>GNS3 (Graphical Network Simulator-3) adalah perangkat lunak emulator jaringan. Dalam penelitian ini, GNS3 digunakan untuk meniru perangkat jaringan seperti router, firewall, dan switch dalam lab virtual. Dengan GNS3, simulasi topologi jaringan bisa dijalankan seperti di dunia nyata, tapi tanpa perlu perangkat fisik.</template>
+  </category>
+
+  <category>
+    <pattern>apa yang perlu dipelajari agar dapat memahami distributed sistem</pattern>
+    <template>Ada strategi routing, VPN, firewall dan materi distributed system lainnya.</template>
+  </category>
+
+  <category>
+    <pattern>mengapa pakai gns3</pattern>
+    <template>Karena GNS3 merupakan aplikasi yang digunakan untuk uji coba networking.</template>
+  </category>
+ 
+  <category>
+    <pattern>apakah tujuan dari pembahasan jurnal ini</pattern>
+    <template>enelitian ini ditujukan untuk perusahaan kecil yang ingin membuat dan mengelola infrastruktur cloud (IaaS) tanpa harus investasi besar di hardware fisik.</template>
+  </category>
+
+  <category>
+    <pattern>apakah tujuan dari pembahasan jurnal ini</pattern>
+    <template>penelitian ini ditujukan untuk perusahaan kecil yang ingin membuat dan mengelola infrastruktur cloud (IaaS) tanpa harus investasi besar di hardware fisik.</template>
+  </category>
+
+  <category>
+    <pattern>apa itu cloudstack</pattern>
+    <template>Apache CloudStack adalah sebuah cloud management platform open-source yang digunakan untuk membangun, mengelola, dan mengoperasikan cloud computing mirip layanan IaaS (Infrastructure as a Service) seperti AWS EC2 atau OpenStack.</template>
+  </category>
+
+  <category>
+    <pattern>apa gunanya melakukan penjaringan cloudstack</pattern>
+    <template>Penjaringan dilakukan untuk memastikan bahwa semua komponen CloudStack—seperti VM, storage, hypervisor, dan network—berfungsi dengan baik tanpa error, Mengidentifikasi masalah (troubleshooting) lebih cepat, Mengukur performa sistem cloud,Menjamin keamanan sistem,dan Validasi konfigurasi sebelum dipakai banyak user</template>
+  </category>
+</aiml>
